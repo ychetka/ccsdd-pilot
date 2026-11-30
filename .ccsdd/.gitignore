@@ -1,0 +1,8 @@
+inbox/
+decisions/
+current_brief.md
+runtime_state.json
+journal.lock
+journal.jsonl
+.ops.lock
+.verify.lock
