@@ -6,3 +6,7 @@ journal.lock
 journal.jsonl
 .ops.lock
 .verify.lock
+outbox/
+logs/
+state/
+on_turn.sh
