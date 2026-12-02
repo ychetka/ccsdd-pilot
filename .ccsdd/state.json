@@ -1,0 +1,15 @@
+{
+  "schema_version": "ccsdd.state.v1",
+  "project_id": "beta",
+  "canon_version": "v1.2.19",
+  "phase": "SPEC_COMMITTEE",
+  "cycle": 1,
+  "max_cycles": 3,
+  "required_gate_tier": "TIER_1",
+  "lifecycle_status": "ACTIVE",
+  "active_artifacts": {
+    "spec": null,
+    "plan": null
+  },
+  "pending_escalation": null
+}
