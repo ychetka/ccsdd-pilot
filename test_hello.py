@@ -11,3 +11,7 @@ def test_named():
 
 def test_punctuation():
     assert greet("beta", ".") == "hello, beta."
+
+
+def test_shout():
+    assert greet("beta", shout=True) == "HELLO, BETA!"
